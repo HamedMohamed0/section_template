@@ -1,0 +1,303 @@
+/* Variables */
+:root {
+  --main-color: #10cab7;
+  --sec-color: #2c4755;
+  --section-padding: 60px;
+  --sectoin-background: #f6f6f6;
+  --p-color: #777;
+  --line-height: 1.8;
+  --trasition-duration: 0.4s;
+}
+/* Variables */
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  font-family: "Work Sans", sans-serif;
+}
+
+/* Container Style */
+.container {
+  width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+/* Container Style */
+
+/* Start Header Style */
+
+.container header {
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+.container header .logo img {
+  width: 70px;
+}
+.container header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+}
+
+.container header .nav-mobile {
+  display: none;
+}
+.container header .burger-icon {
+  display: none;
+}
+
+.container header .nav ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+.container header .nav ul a {
+  text-decoration: none;
+  font-size: 16px;
+  color: black;
+  transition: var(--trasition-duration);
+  -webkit-transition: var(--trasition-duration);
+  -moz-transition: var(--trasition-duration);
+  -ms-transition: var(--trasition-duration);
+  -o-transition: var(--trasition-duration);
+}
+.container header .nav ul a:hover {
+  color: var(--main-color);
+}
+.container header .login-btn button {
+  padding: 10px 20px;
+  font-size: 16px;
+  border-radius: 5px;
+  -webkit-border-radius: 5px;
+  -moz-border-radius: 5px;
+  -ms-border-radius: 5px;
+  -o-border-radius: 5px;
+  border: none;
+  background-color: var(--sec-color);
+  color: white;
+  transition: var(--trasition-duration);
+  -webkit-transition: var(--trasition-duration);
+  -moz-transition: var(--trasition-duration);
+  -ms-transition: var(--trasition-duration);
+  -o-transition: var(--trasition-duration);
+  cursor: pointer;
+}
+.container header .login-btn button:hover {
+  background-color: var(--main-color);
+}
+/* End Header Style */
+
+/* Start Landing Style */
+
+.landing {
+  background-image: url(../images/landing.jpg);
+  height: calc(100vh - 59px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.landing .landing-text {
+  text-align: center;
+}
+.landing .landing-text h1 {
+  font-size: 48px;
+  color: var(--main-color);
+  margin-bottom: 20px;
+}
+.landing .landing-text p {
+  font-size: 20px;
+}
+
+/* End Landing Style */
+
+/* Start Portfolio Style */
+.portfolio {
+  padding-top: var(--section-padding);
+  padding-bottom: var(--section-padding);
+  background-color: var(--sectoin-background);
+}
+.portfolio .container .portfolio-cards {
+  display: flex;
+  gap: 40px;
+}
+.portfolio .container .portfolio-cards .card {
+  text-align: center;
+}
+.portfolio .container .portfolio-cards .card i {
+  font-size: 32px;
+  color: var(--main-color);
+}
+.portfolio .container .portfolio-cards .card h3 {
+  font-size: 18px;
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+.portfolio .container .portfolio-cards .card p {
+  line-height: var(--line-height);
+  color: var(--p-color);
+}
+
+
+/* End Portfolio Style */
+/* Start Services Style  */
+.services {
+  padding-top: var(--section-padding);
+  padding-bottom: var(--section-padding);
+}
+.section-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+.section-header h2 {
+  font-size: 100px;
+  color: #ddd;
+}
+.section-header p {
+  font-size: 18px;
+  color: var(--p-color);
+  margin-top: -30px;
+}
+.services .container .ser-content {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  margin-top: 100px;
+}
+.services .container .ser-content .ser-box {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 60px 20px;
+}
+.services .container .ser-content .ser-box .card {
+  width: 45%;
+  display: flex;
+  gap: 20px;
+}
+.services .container .ser-content .ser-box .card i {
+  font-size: 32px;
+  color: var(--main-color);
+}
+.services .container .ser-content .ser-box .card .text h3 {
+  margin-bottom: 20px;
+}
+.services .container .ser-content .ser-box .card .text p {
+  color: var(--p-color);
+  font-weight: 300;
+  line-height: var(--line-height);
+}
+.services .container .ser-content .ser-image img {
+  width: 260px;
+  border-radius: 10px;
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  -ms-border-radius: 10px;
+  -o-border-radius: 10px;
+}
+.services .container .ser-content .ser-image {
+  position: relative;
+  z-index: 10;
+}
+.services .container .ser-content .ser-image::after {
+  content: "";
+  position: absolute;
+  width: 100px;
+  height: 450px;
+  top: 0;
+  right: -50px;
+  background-color: var(--sec-color);
+  top: 50%;
+  transform: translateY(-50%);
+  -webkit-transform: translateY(-50%);
+  -moz-transform: translateY(-50%);
+  -ms-transform: translateY(-50%);
+  -o-transform: translateY(-50%);
+  z-index: -10;
+  border-radius: 10px;
+  -webkit-border-radius: 10px;
+  -moz-border-radius: 10px;
+  -ms-border-radius: 10px;
+  -o-border-radius: 10px;
+}
+/* Start Services Style  */
+/* Start Section 3 Style  */
+.section-3 {
+  padding-top: var(--section-padding);
+  padding-bottom: var(--section-padding);
+  background-color: var(--sectoin-background);
+}
+.section-3 .container .box {
+  display: flex;
+  gap: 40px;
+}
+.section-3 .container .box .card {
+  background-color: white;
+  border-radius: 10px;
+}
+.section-3 .container .box .card img {
+  width: 100%;
+  border-radius: 10px 10px 0 0;
+}
+.section-3 .container .box .card .text {
+  padding: 20px;
+}
+.section-3 .container .box .card .text h3 {
+  margin-bottom: 20px;
+}
+.section-3 .container .box .card .text p {
+  line-height: var(--line-height);
+  color: var(--p-color);
+}
+
+/* End Section 3 Style  */
+/* Start Contact Style  */
+.contact {
+  padding-top: var(--section-padding);
+  padding-bottom: var(--section-padding);
+}
+.contact .text {
+  text-align: center;
+}
+.contact .text h2 {
+  font-size: 35px;
+  color: var(--sec-color);
+  margin-bottom: 20px;
+  font-weight: 800;
+}
+.contact .text a {
+  text-decoration: none;
+  font-size: 35px;
+  color: var(--main-color);
+  font-weight: 800;
+}
+.contact .text .social {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  gap: 10px;
+}
+.contact .text .social .icons i {
+  color: var(--sec-color);
+}
+
+/* End Contact Style  */
+/* Start Footer Style */
+footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+  background-color: var(--sec-color);
+}
+footer p {
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+}
+footer span {
+  color: var(--main-color);
+}
+/* End Footer Style */
